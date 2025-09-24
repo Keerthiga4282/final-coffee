@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--project title-->
+    <title>Coffee shop website using bootstrap</title>
+    <!--favourite icon-->
+    <link rel="shortcut icon" href="./assets/images/logo.png" type="image/x-icon">
+    <!--font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+    <!--Css link-->
+    <link rel="stylesheet" href="./style.css">
+    <!-- <link rel="stylesheet" href="./navBar.css"> -->
+    <!-- <link rel="stylesheet" href="./heroSection.css"> -->
+    <!-- <link rel="stylesheet" href="./menu.css"> -->
+    <!-- <link rel="stylesheet" href="./facility.css"> -->
+    <!-- <link rel="stylesheet" href="./popularMenu.css"> -->
+    <!-- <link rel="stylesheet" href="./gallery.css"> -->
+    <!-- <link rel="stylesheet" href="./team.css"> -->
+    <!-- <link rel="stylesheet" href="./contact.css"> -->
+    <!-- <link rel="stylesheet" href="./contactIcon.css"> -->
+
+    <!--font awesome cnd link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <header><!-- 1.parentContainer-->
+        <nav class="navBar componentSpacing"> <!-- 2.component-->
+            <div class="navBarContainer screenSize"><!--3.componenetContainer-->
+                <div class="navBarBodyone grid-2"><!--4.row-->
+                    <div class="navBarBlockone"><!--5.column-->
+                        <div class="navBarBoxone"><!--subColumn-->
+                            <figure>
+                                <img src="./assets/images/logo.png" alt="logo">
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="navBarBlock">
+                        <div class="navBarBox">
+                        <label for="iconToggle" class="hamburgerIcon">
+                            <i class="fa-solid fa-bars"></i>
+                        </label>
+                        <input type="checkbox"id="iconToggle"><!--5.column-->
+                        
+                            <!--6.subColumn-->
+                            <ul class="navLinks dflex">
+                                <li><a href="#">Home</a></li>
+                                <li><a href="#">About</a></li>
+                                <li><a href="#">Menu</a></li>
+                                <li><a href="#">Gallery</a></li>
+                                <li><a href="#">Team</a></li>
+                                <li><a href="#">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="heroSection"><!--2.component-->
+            <div class="heroSectionContainer"><!--3.componenetContainer-->
+                <div class="heroSectionBodyone"><!--4.row-->
+                    <div class="heroSectionBlockone"><!--5.column-->
+                        <div class="heroSectionBoxone dflex-col"><!--6.subColumn-->
+                            <h1>Coffee Heaven</h1>
+                            <p>Lorem Ipsum Dolor, Sit Amet Consectetur Adipisicing Elit. Adipisci Ipsa Id Vero
+                                Perferendis, Reiciendis Dolores!
+                            </p>
+                            <button>About Us</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main><!-- 1.parentContainer-->
+        <section class="menu componentSpacing"><!--2.component-->
+            <div class="menuContainer screenSize"><!--3.componenetContainer-->
+                <div class="menuBodyone grid-2"><!--4.row-->
+                    <div class="menuBlockone"><!--5.column-->
+                        <div class="menuBoxone"><!--6.subColumn-->
+                            <figure>
+                                <img src="./assets/images/about-img.jpg" alt="about-img">
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="menuBlocktwo"><!--5.column-->
+                        <div class="menuBox"><!--6.subColumn-->
+                            <h2>A Cup Of Coffee Can Complete Your Day </h2>
+                            <p>Lorem Ipsum Dolor, Sit Amet Consectetur Adipisicing Elit. Pariatur, Esse Corrupti.
+                                Incidunt Fuga Sit Numquam Est Consequatur Provident Ipsa Quidem! Lorem</p>
+                            <button>Our Menu</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="facility componentSpacing"><!--2.component-->
+            <div class="facilityContainer screenSize"><!--3.componentContainer-->
+                <div class="facilityBodyone grid-1"><!--4.row-->
+                    <div class="facilityBlockone"><!--5.column-->
+                        <div class="headingBox dflex-col"><!--6.subColumn-->
+
+                            <figure>
+                                <img src="./assets/images/heading-img.jpg" alt="heading-img">
+                            </figure>
+                            <h2>Our Facility</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="facilityBodytwo grid-4"><!--4.row-->
+                    <div class="facilityBlocktwo"><!--5.column-->
+                        <div class="facilityBox dflex-col"><!--6.subColumn-->
+                            <figure class="facilityCardHeader">
+                                <img src="./assets/images/icon-1.png" alt="icon-1">
+                            </figure>
+                            <div class="facilityCardMain">
+                                <h3>Varieties Of Coffee</h3>
+                                <p>Lorem Ipsum Dolor, Sit Amet Consectetur Adipisicing Elit.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="facilityBlockthree"><!--5.column-->
+                        <div class="facilityBox dflex-col"><!--6.subColumn-->
+                            <figure class="facilityCardHeader">
+                                <img src="./assets/images/icon-2.png" alt="icon-2">
+                            </figure>
+                            <div class="facilityCardMain">
+                                <h3>Coffee Beans</h3>
+                                <p>Lorem Ipsum Dolor, Sit Amet Consectetur Adipisicing Elit.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="facilityBlockfour"><!--5.column-->
+                        <div class="facilityBox dflex-col"><!--6.subColumn-->
+                            <figure class="facilityCardHeader">
+                                <img src="./assets/images/icon-3.png" alt="icon-3">
+                            </figure>
+                            <div class="facilityCardMain">
+                                <h3>Breakfast And Sweets</h3>
+                                <p>Lorem Ipsum Dolor, Sit Amet Consectetur Adipisicing Elit.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="facilityBlockfive"><!--5.column-->
+                        <div class="facilityBox dflex-col"><!--6.subColumn-->
+                            <figure class="facilityCardHeader">
+                                <img src="./assets/images/icon-4.png" alt="icon-4">
+                            </figure>
+                            <div class="facilityCardMain">
+                                <h3>Ready To Go Coffee</h3>
+                                <p>Lorem Ipsum Dolor, Sit Amet Consectetur Adipisicing Elit.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="popularMenu componentSpacing"><!--2.component-->
+            <div class="popularMenuContainer"><!--3.componentContainer-->
+                <div class="popularMenuBodyone grid-1"><!--4.row-->
+                    <div class="popularMenuBlockone"><!--5.column-->
+                        <div class="headingBox dflex-col"><!--6.subColumn-->
+                            <figure>
+                                <img src="./assets/images/heading-img.jpg" alt="heading-img">
+                            </figure>
+
+                            <h2>Popular Menu</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="popularMenuBodytwo grid-3"><!--4.row-->
+                    <div class="popularMenuBlocktwo"><!--5.column-->
+                        <div class="popularMenuBox dflex-col"><!--6.subColumn-->
+                            <figure class="popularMenuCardHeader">
+                                <img src="./assets/images/menu-1.png" alt="menu-1">
+                            </figure>
+                            <div class="popularMenuCardMain">
+                                <h3>Love You Coffee</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="popularMenuBlockthree"><!--5.column-->
+                        <div class="popularMenuBox dflex-col"><!--6.subColumn-->
+                            <figure class="popularMenuCardHeader">
+                                <img src="./assets/images/menu-2.png" alt="menu-2">
+                            </figure>
+                            <div class="popularMenuCardMain">
+                                <h3>Cappuccino</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="popularMenuBlockfour"><!--5.column-->
+                        <div class="popularMenuBox dflex-col"><!--6.subColumn-->
+                            <figure class="popularMenuCardHeader">
+                                <img src="./assets/images/menu-3.png" alt="menu-3.png">
+                            </figure>
+                            <div class="popularMenuCardMain">
+                                <h3>Mocha Coffee</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="popularMenuBlockfive"><!--5.column-->
+                        <div class="popularMenuBox dflex-col"><!--6.subColumn-->
+                            <figure class="popularMenuCardHeader"></figure>
+                            <img src="./assets/images/menu-4.png" alt="menu-4.png">
+                            </figure>
+                            <div class="popularMenuCardMain">
+                                <h3>Frappuccino</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="popularMenuBlocksix"><!--5.column-->
+                        <div class="popularMenuBox dflex-col"><!--6.subColumn-->
+                            <figure class="popularMenuCardHeader"></figure>
+                            <img src="./assets/images/menu-5.png" alt="menu-5">
+                            </figure>
+                            <div class="popularMenuCardMain">
+                                <h3>Black Coffee</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="popularMenuBlockseven"><!--5.column-->
+                        <div class="popularMenuBox dflex-col"><!--6.subColumn-->
+                            <figure class="popularMenuCardHeader">
+                                <img src="./assets/images/menu-6.png" alt="menu-6">
+                            </figure>
+                            <div class="popularMenuCardMain">
+                                <h3>Love Heart Coffee</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+            </div>
+        </section>
+        <section class="gallery componentSpacing"><!--2.component-->
+            <div class="galleryContainer screenSize"><!--3.componentContainer-->
+                <div class="galleryBodyone grid-1"><!--4.row-->
+                    <div class="galleryBlockone"><!--5.column-->
+                        <div class="headingBox dflex-col"><!--6.subColumn-->
+                            <figure>
+                                <img src="./assets/images/heading-img.jpg" alt="heading-img">
+                            </figure>
+                            <h2>Our Gallery</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="galleryBodytwo grid-3"><!--4.row-->
+                    <div class="galleryBlocktwo"><!--5.column-->
+                        <div class="galleryBox dflex"><!--6.subColumn-->
+                            <figure>
+                                <img src="./assets/images/gallery-1.jpg" alt="gallery-1">
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="galleryBlockthree"><!--5.column-->
+                        <div class="galleryBox dflex"><!--6.subColumn-->
+                            <figure>
+                                <img src="./assets/images/gallery-2.jpg" alt="gallery-2">
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="galleryBlockfour"><!--5.column-->
+                        <div class="galleryBox dflex"><!--6.subColumn-->
+                            <figure>
+                                <img src="./assets/images/gallery-3.jpg" alt="gallery-3">
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="galleryBlockfive"><!--5.column-->
+                        <div class="galleryBox dflex"><!--6.subColumn-->
+                            <figure>
+                                <img src="./assets/images/gallery-4.jpg" alt="gallery-4">
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="galleryBlocksix"><!--5.column-->
+                        <div class="galleryBox dflex"><!--6.subColumn-->
+                            <figure>
+                                <img src="./assets/images/gallery-5.jpg" alt="gallery-5">
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="galleryBlockseven"><!--5.column-->
+                        <div class="galleryBox dflex"><!--6.subColumn-->
+                            <figure>
+                                <img src="./assets/images/gallery-6.jpg" alt="gallery-6">
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="team componentSpacing"><!--.component-->
+            <div class="teamContainer"><!--3.componentContainer-->
+                <div class="teamBodyone grid-1"><!--4.row-->
+                    <div class="teamBlockone"><!--5.column-->
+                        <div class="headingBox dflex-col">
+                            <figure><!--6.subColumn-->
+                                <img src="./assets/images/heading-img.jpg" alt="heading-img">
+                            </figure>
+                            <h2>Our Team</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="teamBodytwo grid-3"><!--4.row-->
+                    <div class="teamBlocktwo"><!--5.column-->
+                        <div class="teamBox dflex-col"><!--6.subColumn-->
+                            <figure class="teamCardHeader">
+                                <img src="./assets/images/our-team-1.jpg" alt="our-team-1">
+                            </figure>
+                            <div class="teamCardMain">
+                                <h3>John Deo</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="teamBlockthreee"><!--5.column-->
+                        <div class="teamBox dflex-col"><!--6.subColumn-->
+                            <figure class="teamCardHeader">
+                                <img src="./assets/images/our-team-2.jpg" alt="our-team-2">
+                            </figure>
+                            <div class="teamCardMain">
+                                <h3>John Deo</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="teamBlockfour"><!--5.column-->
+                        <div class="teamBox dflex-col"><!--6.subColumn-->
+                            <figure class="teamCardHeader">
+                                <img src="./assets/images/our-team-3.jpg" alt="our-team-3">
+                            </figure>
+                            <div class="teamCardMain">
+                                <h3>John Deo</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="teamBlockfive"><!--5.column-->
+                        <div class="teamBox dflex-col"><!--6.subColumn-->
+                            <figure class="teamCardHeader">
+                                <img src="./assets/images/our-team-4.jpg" alt="our-team-4">
+                            </figure>
+                            <div class="teamCardMain">
+                                <h3>John Deo</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="teamBlocksix"><!--5.column-->
+                        <div class="teamBox dflex-col"><!--6.subColumn-->
+                            <figure class="teamCardHeader">
+                                <img src="./assets/images/our-team-5.jpg" alt="our-team-5">
+                            </figure>
+                            <div class="teamCardMain">
+                                <h3>John Deo</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="teamBlockseven"><!--5.column-->
+                        <div class="teamBox dflex-col"><!--6.subColumn-->
+                            <figure class="teamCardHeader">
+                                <img src="./assets/images/our-team-6.jpg" alt="our-team-6">
+                            </figure>
+                            <div class="teamCardMain">
+                                <h3>John Deo</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+    </main>
+
+    <footer><!-- 1.parentContainer-->
+        <div class="contact componentSpacing"><!--2.component-->
+            <div class="contactContainer screenSize"><!--3.componentContainer-->
+                <div class="contactBodyone grid-1"><!--4.row-->
+                    <div class="contactBlockone"><!--5.column-->
+                        <div class="headingBox dflex-col"><!--6.subColumn-->
+                            <figure>
+                                <img src="./assets/images/heading-img.jpg" alt="heading-img">
+                            </figure>
+                            <h2>Contact Us</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="contactBodytwo grid-2"><!--4.row-->
+                    <div class="contactBlocktwo"><!--5.column-->
+                        <div class="contactBoxtwo"><!--6.subColumn-->
+                            <figure>
+                                <img src="./assets/images/contact-img (1).jpg" alt="contact-img (1)">
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="contactBlockthree"><!--5.column-->
+                        <div class="contactBoxthree">
+                            <h3>Book A Table</h3>
+                            <form action="submit" method="post">
+                                <div class="formGroup">
+                                    <label for="name"></label>
+                                    <input type="text" id="name" name="username" placeholder="Enter Your Name">
+                                    </div>
+                                    <div class="formGroup">
+                                        <label for="number"></label>
+                                    <input type="number" id="number" name="phone number"  placeholder="Enter Your Number">
+                                    </div>
+                                     <div class="formGroup">
+                                        <label for="guest"></label>
+                                    <input type="number" id="guest" name="no of guests"  placeholder="How Many Guests">
+                                    </div>
+                                    <button type="submit">Send message
+
+                                    </button>
+                            </form>
+                        </div><!--6.subColumn-->
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="contactIcon "><!--2.component-->
+            <div class="contactIconContainer  screenSize"><!--3.componentContainer-->
+                <div class="contactIconBodyone grid-4"><!--4.row-->
+                    <div class="contactIconBlockone"><!--5.column-->
+                        <div class="contactIconBox"><!--6.subColumn-->
+                            <div class="contactIconCardHeader">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+
+                            <div class="contactIconCardMain">
+                                <h3>Our Email</h3>
+                                <p>Shaakshi@Gmail.com</p>
+                                <p> Hyhy@Gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contactIconBlocktwo"><!--5.column-->
+                        <div class="contactIconBox"><!--6.subColumn-->
+                            <div class="contactIconCardHeader">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div class="contactIconCardMain">
+                                <h3>Opening Hours</h3>
+                                <p>07:00am to 09:00pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contactIconBlockthree"><!--5.column-->
+                        <div class="contactIconBox"><!--6.subColumn-->
+                            <div class="contactIconCardHeader">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="contactIconCardMain">
+                                <h3>Shop Location</h3>
+                                <p>Mumbai, India- 400101</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contactIconBlockfour"><!--5.column-->
+                        <div class="contactIconBox"><!--6.subColumn-->
+                            <div class="contactIconCardHeader">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="contactIconCardMain">
+                                <h3>Our Number</h3>
+                                <p>+91-123-456-7890</p>
+                                <p> +91-111-222-333</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="contactIconBodytwo"><!--4.row-->
+                    <div class="contactIconBlockfive"><!--5.column-->
+                        <div class="contactIconBoxfive"><!--6.subColumn-->
+                            <div class="contactIconCardMain">
+                                <p>© Copyright @ 2022 by <span>Mr. Web Designer </span>| All Rights Reserved</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
